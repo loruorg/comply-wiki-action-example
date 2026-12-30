@@ -1,0 +1,16 @@
+name: Compliance
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 7 * * 1"
+permissions:
+  issues: write
+concurrency: compliance
+jobs:
+  checklists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: loruorg/comply-wiki-action@main
+        with:
+          frameworks: soc-2, dora
+          remind-days: "120"
