@@ -10,7 +10,7 @@ jobs:
   checklists:
     runs-on: ubuntu-latest
     steps:
-      - uses: loruorg/comply-wiki-action@main
+      - uses: loruorg/comply-wiki-action@v1
         with:
           frameworks: soc-2, gdpr, dora
           remind-days: "120"
